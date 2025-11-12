@@ -1,0 +1,27 @@
+skills,min_score,max_score,role
+"Python, Machine Learning, SQL, Artificial Intelligence",90,100,ML Developer
+"HTML, CSS, JavaScript, React",70,90,Frontend Developer
+"HTML, CSS, JavaScript",60,80,Frontend Developer
+"Python, Deep Learning, NLP, Azure, Computer Vision",95,100,ML Developer
+"Python, Excel, SQL, Power BI, Statistics",80,100,ML Engineer
+"Java, Python, SQL",60,90,Backend Developer
+"AWS, Azure, Docker, Kubernetes, Linux",90,100,Cloud Engineer
+"Java, Spring Boot, SQL, AWS",90,100,Java Developer
+"Figma, Adobe XD, Wireframing, Prototyping",50,70,UI/UX Designer
+"Flutter, Dart, Firebase, Android Studio",80,100,Mobile App Developer
+"Python, Power BI, Excel, SQL",70,80,AI Engineer
+"Node.js, Express, MongoDB",70,90,Backend Developer
+"Java, Spring Boot, MySQL",60,90,AI Engineer
+"Java, React, Spring Boot, MySQL",70,100,Java Full Stack Developer
+"HTML, CSS, Java Script, React, Node.js, Python, Java, SQL",60,80,Full Stack Developer
+"Java, Web Development, Python",50,90,Web Developer
+"Java, Web Development, Python, SQL",70,100,Web Developer
+"Java, React, Spring Boot, MySQL, Git",70,90,Java Developer
+"Jenkins, Docker, Kubernetes, CI/CD, AWS",60,90,DevOps Engineer
+"SQL, PL/SQL, Oracle DB, Backup, Recovery",50,90,Database Administrator
+"Product Strategy, Market Research, Agile, Roadmapping, Stakeholder Management, UX Understanding",65,70,Product Manager
+"Project Planning, Agile, Scrum, Risk Management, Leadership, Communication, Jira",60,100,Project Manager
+"Recruitment, HR Policies, Payroll, Conflict Resolution, Performance Management",55,100,HR Manager
+"Data Analysis, SQL, Documentation, Agile, Problem Solving",65,100,Business Analyst
+"Python, Machine Learning, Statistics, Data Visualization, SQL, Pandas, NumPy, Deep Learning",70,100,Data Scientist
+"SQL, Excel, Data Visualization, Power BI, Tableau, Python, Data Cleaning, Reporting",70,100,Data Analyst
